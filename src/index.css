@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-body: "Aptos", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --surface-base: #f4f7fb;
+  --surface-soft: rgba(255, 255, 255, 0.74);
+  --surface-strong: #ffffff;
+  --surface-inverse: #08152c;
+  --brand-deep: #092348;
+  --brand-blue: #174ea6;
+  --accent-gold: #d8af5f;
+  --accent-sky: #4bb6e6;
+  --ink: #11213b;
+  --muted: #60708a;
+  --border-strong: rgba(15, 23, 42, 0.12);
+  --success: #16a34a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.dark {
+  --surface-base: #06101f;
+  --surface-soft: rgba(8, 18, 36, 0.74);
+  --surface-strong: #0c1728;
+  --surface-inverse: #eff5ff;
+  --ink: #eef4ff;
+  --muted: #a7b5cb;
+  --border-strong: rgba(255, 255, 255, 0.12);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.12), transparent 22%),
+    radial-gradient(circle at top right, rgba(216, 175, 95, 0.16), transparent 18%),
+    var(--surface-base);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(75, 182, 230, 0.22);
+}
+
+@layer components {
+  .glass-panel {
+    @apply border backdrop-blur-2xl;
+    border-color: var(--border-strong);
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.82),
+      rgba(255, 255, 255, 0.58)
+    );
+  }
+
+  .dark .glass-panel {
+    background: linear-gradient(
+      180deg,
+      rgba(8, 18, 36, 0.9),
+      rgba(8, 18, 36, 0.72)
+    );
+  }
+
+  .section-shell {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .input-field {
+    @apply w-full rounded-[1.4rem] border px-4 py-3.5 text-sm outline-none;
+    border-color: var(--border-strong);
+    background: color-mix(in srgb, var(--surface-strong) 82%, transparent);
+    color: var(--ink);
+  }
+
+  .input-field::placeholder {
+    color: var(--muted);
+  }
+
+  .input-field:focus {
+    border-color: var(--accent-sky);
+    box-shadow: 0 0 0 4px rgba(75, 182, 230, 0.14);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
