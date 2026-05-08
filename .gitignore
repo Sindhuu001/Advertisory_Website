@@ -1,10 +1,10 @@
-<<<<<<< HEAD
+
 node_modules
 dist
 *.tsbuildinfo
 vite.config.js
 vite.config.d.ts
-=======
+
 # Compiled class file
 *.class
 
@@ -29,4 +29,4 @@ vite.config.d.ts
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
->>>>>>> 1c45272dcc7b5e0d66c160726cf737c693782fc9
+
