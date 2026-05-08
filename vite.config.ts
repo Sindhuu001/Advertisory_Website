@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import { fileURLToPath, URL } from "url";
 
 export default defineConfig({
- // base: "/Advertisory_Website/",
+ base: "/Advertisory_Website/",
   plugins: [react()],
   resolve: {
     alias: {
