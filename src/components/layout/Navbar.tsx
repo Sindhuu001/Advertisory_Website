@@ -48,7 +48,7 @@ export function Navbar() {
                 Aurora Heights
               </p>
               <p className="text-[10px] font-semibold uppercase tracking-[0.32em] text-[var(--muted)]">
-                International School
+                School
               </p>
             </div>
           </Link>

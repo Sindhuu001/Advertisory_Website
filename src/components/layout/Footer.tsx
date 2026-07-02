@@ -85,13 +85,13 @@ export function Footer() {
                   Aurora Heights
                 </p>
                 <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[var(--muted)]">
-                  International School
+                  School
                 </p>
               </div>
             </div>
             <p className="mt-5 max-w-xl text-sm leading-8 text-[var(--muted)]">
               Empowering future leaders through quality education, character,
-              creativity, and a globally inspired campus experience.
+              creativity, and a welcoming campus experience.
             </p>
           </div>
 
@@ -140,8 +140,8 @@ export function Footer() {
         </div>
 
         <div className="mt-10 border-t border-[var(--border-strong)] pt-6 text-sm text-[var(--muted)]">
-          (c) 2026 Aurora Heights International School. Crafted for a premium,
-          trusted admissions experience.
+          (c) 2026 Aurora Heights School. Crafted for a premium, trusted
+          admissions experience.
         </div>
       </div>
     </footer>

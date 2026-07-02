@@ -39,50 +39,44 @@ export const featuredPrograms = [
     title: "Early Years Discovery",
     stat: "Ages 3-6",
     description:
-      "Play-based exploration, communication, and social confidence shaped through joyful learning.",
+      "Play-based learning, communication, and social confidence through joyful activities.",
   },
   {
-    title: "Global Primary Years",
+    title: "Primary Years",
     stat: "Grades 1-5",
     description:
-      "Strong foundations in literacy, numeracy, inquiry, and collaboration through integrated projects.",
+      "Clear foundations in reading, math, and teamwork through hands-on learning.",
   },
   {
     title: "STEM & Innovation Academy",
     stat: "Grades 6-10",
     description:
-      "Robotics, design thinking, coding, and scientific research in a future-facing environment.",
-  },
-  {
-    title: "University Prep Pathways",
-    stat: "Grades 11-12",
-    description:
-      "Advanced academics, portfolio mentoring, and admissions guidance for top-tier universities.",
+      "Practical science, coding, and design thinking to build problem-solving confidence.",
   },
 ];
 
 export const differentiators = [
   {
-    title: "Tailored Learning Journeys",
+    title: "Academic Excellence",
     description:
-      "Students benefit from personalised mentorship, wellbeing guidance, and clear progress pathways.",
+      "Focused teaching, strong fundamentals, and clear progress goals help each student grow.",
   },
   {
-    title: "Global Curriculum Depth",
+    title: "Experienced Teachers",
     description:
-      "Our curriculum blends interdisciplinary learning, strong fundamentals, and international best practices.",
+      "Seasoned educators guide learning with care, consistency, and subject expertise.",
   },
   {
-    title: "Leadership Beyond Classrooms",
+    title: "Safe and Supportive Learning Environment",
     description:
-      "Entrepreneurship, service, athletics, and performing arts are embedded into daily school life.",
+      "A disciplined, caring school culture where every student is known and encouraged.",
   },
 ];
 
 export const testimonials = [
   {
     quote:
-      "Aurora Heights gave our daughter both ambition and belonging. The environment feels globally polished yet deeply caring.",
+      "Aurora Heights gave our daughter both ambition and belonging. The environment feels polished yet deeply caring.",
     name: "Rina Malhotra",
     role: "Parent of Grade 8 Student",
     image:
@@ -148,9 +142,9 @@ export const historyTimeline = [
   },
   {
     year: "2020",
-    title: "Global Partnerships",
+    title: "Community Partnerships",
     description:
-      "Exchange initiatives and university collaborations strengthened international exposure.",
+      "Exchange initiatives and university collaborations widened student opportunities.",
   },
   {
     year: "2025",
@@ -165,7 +159,7 @@ export const facultyHighlights = [
     name: "Dr. Helena Brooks",
     role: "Principal",
     summary:
-      "A visionary school leader with two decades of international experience in academic excellence and student wellbeing.",
+      "A visionary school leader with two decades of experience in academic excellence and student wellbeing.",
   },
   {
     name: "Marcus Iyer",
@@ -183,28 +177,22 @@ export const facultyHighlights = [
     name: "Noah Fernandes",
     role: "Head of Performing Arts",
     summary:
-      "Curates award-winning theatre, music, and student expression platforms with global stagecraft influences.",
+      "Curates award-winning theatre, music, and student expression platforms with strong creative direction.",
   },
 ];
 
 export const academicTracks = [
   {
-    title: "Foundational Learning",
-    feature: "Project-led classrooms",
+    title: "Primary School",
+    feature: "Foundations in literacy and numeracy",
     description:
-      "Early and primary years focused on strong fundamentals, inquiry, and joyful confidence-building.",
+      "A warm, structured program that builds reading, math, and confidence.",
   },
   {
-    title: "Middle School Futures",
-    feature: "Integrated humanities and technology",
+    title: "Secondary School",
+    feature: "Academic growth and future planning",
     description:
-      "Students deepen critical thinking, communication, and applied problem solving across disciplines.",
-  },
-  {
-    title: "Senior School Pathways",
-    feature: "College readiness mentoring",
-    description:
-      "Advanced coursework, career exploration, and global university preparation shape ambitious next steps.",
+      "Focused middle and upper years coaching for stronger study habits and goals.",
   },
 ];
 
@@ -296,14 +284,14 @@ export const faqItems = [
       "Yes. We offer merit-based and needs-informed support during the admissions cycle for exceptional learners.",
   },
   {
-    question: "Can international students apply?",
+    question: "Can students from abroad apply?",
     answer:
-      "Absolutely. International families are welcome, and our admissions team guides documentation, placement, and transition planning.",
+      "Absolutely. Families from abroad are welcome, and our admissions team guides documentation, placement, and transition planning.",
   },
   {
     question: "What curriculum does the school follow?",
     answer:
-      "Our academic framework blends international best practices with interdisciplinary, future-ready learning pathways.",
+      "Our academic framework blends best practices with interdisciplinary, future-ready learning pathways.",
   },
   {
     question: "Is school transport available?",
@@ -347,9 +335,9 @@ export const masonryGallery = [
 
 export const eventHighlights = [
   {
-    title: "Global Cultures Week",
+    title: "Cultures Week",
     description:
-      "A vibrant celebration of world perspectives, student showcases, and family community engagement.",
+      "A vibrant celebration of perspectives, student showcases, and family community engagement.",
   },
   {
     title: "University Futures Forum",

@@ -46,7 +46,7 @@ export function AcademicsPage() {
       <PageHero
         eyebrow="Academics"
         title="Academic pathways designed for curiosity, confidence, and achievement."
-        description="Discover our global curriculum pathways, future-focused classrooms, and learning experiences that balance rigor with relevance."
+        description="Discover our curriculum pathways, future-focused classrooms, and learning experiences that balance rigor with relevance."
         image="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=1400&q=80"
         primaryCta={{ label: "Apply for Admission", href: "/admissions" }}
         secondaryCta={{ label: "View Campus Life", href: "/gallery" }}
@@ -158,7 +158,7 @@ export function AcademicsPage() {
           <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {[
               "Robotics and AI",
-              "Global Languages",
+              "Language Studies",
               "Performing Arts",
               "Entrepreneurship Studio",
             ].map((course, index) => (

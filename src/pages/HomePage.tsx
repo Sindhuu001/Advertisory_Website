@@ -43,12 +43,12 @@ export function HomePage() {
               Future Ready Education
             </div>
             <h1 className="mt-7 max-w-4xl font-display text-5xl leading-[1.04] text-[var(--ink)] sm:text-6xl lg:text-7xl">
-              Empowering Future Leaders Through Quality Education
+              Empowering Students to Reach New Heights.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[var(--muted)] sm:text-xl">
-              A premium international school experience shaped by academic
-              rigor, pastoral care, and leadership pathways that prepare
-              students for a global tomorrow.
+              A premium school experience shaped by academic rigor, pastoral
+              care, and leadership pathways that prepare students for success
+              tomorrow.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Button href="/admissions" showIcon>
@@ -65,7 +65,8 @@ export function HomePage() {
               </div>
               <div className="inline-flex items-center gap-2">
                 <Award className="h-4 w-4 text-[var(--accent-gold)]" />
-                Global pathways to top universities
+                Our graduates have built successful careers across diverse
+                industries.
               </div>
             </div>
           </Reveal>
@@ -96,8 +97,8 @@ export function HomePage() {
                     Learning Culture
                   </p>
                   <p className="mt-3 text-sm leading-7 text-white/80">
-                    Purposeful mentorship, interdisciplinary projects, and
-                    global citizenship woven into every stage of the journey.
+                    Purposeful mentorship, interdisciplinary projects, and a
+                    supportive culture woven into every stage of the journey.
                   </p>
                 </div>
               </div>

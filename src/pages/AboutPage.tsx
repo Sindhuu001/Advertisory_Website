@@ -10,7 +10,7 @@ const valueCards = [
   {
     title: "Our Vision",
     description:
-      "To shape compassionate, confident, globally minded learners who lead with purpose.",
+      "To shape compassionate, confident learners who lead with purpose.",
     icon: Flag,
   },
   {
@@ -31,8 +31,8 @@ export function AboutPage() {
     <>
       <PageHero
         eyebrow="About Aurora Heights"
-        title="A school legacy built on vision, warmth, and global standards."
-        description="Explore the philosophy, people, and milestones behind Aurora Heights International School."
+        title="A school legacy built on vision, warmth, and strong academic standards."
+        description="Explore the philosophy, people, and milestones behind Aurora Heights School."
         image="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1400&q=80"
         primaryCta={{ label: "Meet Our Faculty", href: "/contact" }}
         secondaryCta={{ label: "Explore Academics", href: "/academics" }}
@@ -43,7 +43,7 @@ export function AboutPage() {
           <Reveal>
             <SectionHeading
               eyebrow="School History"
-              title="From a bold educational vision to a thriving international campus."
+              title="From a bold educational vision to a thriving campus."
               description="Established in 2010, Aurora Heights was created to combine world-class schooling with a deep commitment to character and belonging."
             />
           </Reveal>

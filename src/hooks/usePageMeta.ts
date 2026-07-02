@@ -2,7 +2,7 @@ import { useEffect } from "react";
 
 export function usePageMeta(title: string, description: string) {
   useEffect(() => {
-    document.title = `${title} | Aurora Heights International School`;
+    document.title = `${title} | Aurora Heights School`;
 
     let descriptionTag = document.querySelector(
       'meta[name="description"]'
